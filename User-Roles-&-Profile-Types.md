@@ -28,8 +28,26 @@ The highest-privilege role with **full operational control**.
 - Manage every checkpoint and incident
  
 ---
+  
+## 🧾 Role Summary Table
  
-## Role Summary Table | Capability | CITIZEN | MODERATOR | ADMIN | |------------|:-------:|:---------:|:-----:| | Sign up / Log in | Yes | Yes | Yes | | View own profile | Yes | Yes | Yes | | Submit report | Yes | Yes | Yes | | Vote / Comment on reports | Yes | Yes | Yes | | Estimate route | Yes | Yes | Yes | | Subscribe to alerts | Yes | Yes* | Yes* | | View moderation queue | No | Yes | Yes | | Moderate / delete reports | No | Yes | Yes | | Manage checkpoints / incidents | No | Yes | Yes | | List all users | No | Yes | Yes | | Create user | No | No | Yes | | Delete user | No | No | Yes | | Activate / Deactivate user | No | No | Yes | <sub>*Moderators and Admins can unsubscribe any user from categories/locations.*</sub>
+| Capability | CITIZEN | MODERATOR | ADMIN |
+|------------|:-------:|:---------:|:-----:|
+| Sign up / Log in | ✅ | ✅ | ✅ |
+| View own profile | ✅ | ✅ | ✅ |
+| Submit report | ✅ | ✅ | ✅ |
+| Vote / Comment on reports | ✅ | ✅ | ✅ |
+| Estimate route | ✅ | ✅ | ✅ |
+| Subscribe to alerts | ✅ | ✅* | ✅* |
+| View moderation queue | ❌ | ✅ | ✅ |
+| Moderate / delete reports | ❌ | ✅ | ✅ |
+| Manage checkpoints / incidents | ❌ | ✅ | ✅ |
+| List all users | ❌ | ✅ | ✅ |
+| Create user | ❌ | ❌ | ✅ |
+| Delete user | ❌ | ❌ | ✅ |
+| Activate / Deactivate user | ❌ | ❌ | ✅ |
+ 
+<sub>*Moderators and Admins can unsubscribe any user from categories/locations.*</sub>
  
 ---
  
