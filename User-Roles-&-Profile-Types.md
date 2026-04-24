@@ -29,7 +29,7 @@ The highest-privilege role with **full operational control**.
  
 ---
   
-## 🧾 Role Summary Table
+## Role Summary Table
  
 | Capability | CITIZEN | MODERATOR | ADMIN |
 |------------|:-------:|:---------:|:-----:|
