@@ -5,7 +5,7 @@ Wasel Smart Mobility Backend is a layered, service-oriented Node.js platform des
  
 ---
  
-## Core Features
+## Features
  
 - **JWT-based Authentication** with role-based access control (Admin / Moderator / Citizen)
 - **Route Estimation** with avoidance constraints via OpenRouteService
@@ -20,8 +20,6 @@ Wasel Smart Mobility Backend is a layered, service-oriented Node.js platform des
  
 ---
  
-## Additional Features
- 
 - **GraphQL API** alongside REST for flexible querying
 - **Moderation Queue** with duplicate detection and audit logs
 - **Voting System** for community-driven report validation
@@ -31,26 +29,7 @@ Wasel Smart Mobility Backend is a layered, service-oriented Node.js platform des
 - **ESLint + Prettier** for code quality
 - **Account activation/deactivation** by admins
  
----
- 
-## Project Architecture
- 
-Wasel follows a **classic layered MVC-style architecture** that cleanly separates concerns across five horizontal layers:
- 
-```
-+---------------------------------------------+ | HTTP Clients (Web / Mobile) |
-+------------------+--------------------------+ |
-+------------------v--------------------------+ | 1. Routes Layer (src/routes/v1/) | | - Endpoint definitions | | - Middleware composition |
-+------------------+--------------------------+ |
-+------------------v--------------------------+ | 2. Middleware Layer (src/middlewares/) | | - auth.js (JWT verification) | | - rolesAuthorize.js (RBAC) | | - validators |
-+------------------+--------------------------+ |
-+------------------v--------------------------+ | 3. Controllers Layer (src/controllers/) | | - HTTP request/response handling |
-+------------------+--------------------------+ |
-+------------------v--------------------------+ | 4. Services Layer (src/services/) | | - Business logic | | - External API orchestration |
-+------------------+--------------------------+ |
-+------------------v--------------------------+ | 5. Models Layer (src/models/ - Sequelize) | | - PostgreSQL persistence |
-+---------------------------------------------+
-```
+
  
 ### Request Flow
  
@@ -100,16 +79,7 @@ Node.js was chosen as the backbone of Wasel for several deliberate reasons:
 - **Lightweight concurrency** — The event-loop model handles thousands of simultaneous requests with low memory cost — critical for a mobility app where many users report and query at once.
 - **Unified language** — JavaScript on both client and server reduces the mental switch-cost for full-stack contributors.
 - **Fast iteration** — Hot reload with nodemon and rapid prototyping accelerate development speed without sacrificing quality.
- 
----
- 
-## File Structure
- 
-```
-. |-- Dockerfile |-- docker-compose.yml |-- database/ # SQL scripts & DB init assets |-- docs/wiki/ # Internal markdown wiki mirror |-- k6/ # Performance testing scenarios |-- utils/ # Standalone scripts and helpers |-- src/ | |-- app.js # Express app setup + Swagger UI mount | |-- server.js # HTTP server & DB connection check | |-- config/ # DB, JWT, mailer, ORS configuration | |-- constants/ # Enums - including roles.js | |-- controllers/ # HTTP-layer request handlers | |-- middlewares/ # auth, rolesAuthorize, validators | |-- models/ # Sequelize ORM models | |-- routes/v1/ # Versioned route aggregator | |-- services/ # Business logic + integrations | |-- validators/ # fastest-validator schemas | |-- utils/ # Shared helpers | `-- graphql/ # GraphQL typeDefs, resolvers, auth |-- swagger.js # Generates swagger-output.json |-- swagger-output.json # Generated OpenAPI spec |-- .env.example # Environment template
-`-- package.json
-```
- 
+
 ### Folder Purposes
  
 - **`config/`** — Centralized config loaders (DB pool, JWT secret, SMTP settings, ORS URL/key).
@@ -172,12 +142,3 @@ Every endpoint is version-prefixed to support non-breaking evolution (`/api/v1` 
  
 ---
  
-## Demo Section
- 
-> **Live Demo:** _Coming soon_ — Demo video link will be published at `https://your-demo-link-here`.
->
-> **Screenshots:**
-> - Swagger UI → `docs/images/swagger-ui.png`
-> - Postman Collection Run → `docs/images/postman-run.png`
->
-> Contact the maintainers for early access or a guided walkthrough.
