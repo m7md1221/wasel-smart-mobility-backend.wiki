@@ -9,17 +9,6 @@ Every protected route verifies the JWT via middleware, extracts the user identit
  
 ---
  
-## Authentication Workflow
- 
-```
-+----------+ 1. POST /users/signup +--------------+ | Client | -------------------------> | Backend |
-+----------+ +------+-------+ | hash password (bcrypt) | insert user (role=CITIZEN)
- v
- +--------------+ | PostgreSQL | +------+-------+ |
-+----------+ 2. POST /users/login +------v-------+ | Client | -------------------------> | Verify pw |
-+----+-----+ | Sign JWT | | +------+-------+ | 3. { token, user } | | <-------------------------------------- ' | | 4. Authorization: Bearer <token>
- '-------------------------------------> Protected routes
-```
  
 ### Step-by-Step
  
