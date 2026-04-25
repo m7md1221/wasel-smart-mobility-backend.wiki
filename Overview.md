@@ -210,14 +210,3 @@ Wasel ships with a fully documented API surface accessible via **Swagger UI**:
  
 Every endpoint is version-prefixed to support non-breaking evolution (`/api/v1` → `/api/v2`).
  
----
- 
-## Demo Section
- 
->  **Live Demo:** _Coming soon_ — Demo video link will be published at `https://your-demo-link-here`.
->
->  **Screenshots:**
-> - Swagger UI → `docs/images/swagger-ui.png`
-> - Postman Collection Run → `docs/images/postman-run.png`
->
->  Contact the maintainers for early access or a guided walkthrough.
